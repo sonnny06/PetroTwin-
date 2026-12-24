@@ -150,6 +150,7 @@ export function PetroTwinWorkspace() {
   }, [locale]);
 
   const [loading, setLoading] = useState(true);
+  const [wakingUp, setWakingUp] = useState(false);
   const [forecasting, setForecasting] = useState(false);
   const [reconciling, setReconciling] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
